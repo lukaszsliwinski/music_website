@@ -2,7 +2,7 @@
 
 **[www.lukaszsliwinski.pl](https://www.lukaszsliwinski.pl)**
 
-![Screenshot of the website landing section](app/opengraph-image.png)
+![Screenshot of the website landing section](app/opengraph-image.jpg)
 
 ## About the project
 

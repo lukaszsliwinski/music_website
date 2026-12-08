@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   openGraph: {
     url: "/",
-    siteName: "Łukasz Śliwiński",
+    siteName: "Łukasz Śliwiński | Muzyka",
     locale: "pl_PL",
     type: "website",
   },
